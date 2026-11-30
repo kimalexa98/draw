@@ -98,10 +98,10 @@
           <mxGeometry height="60" width="120" x="60" y="380" as="geometry" />
         </mxCell>
         <mxCell id="pQOqhlOsMSC7EEWwHpTH-15" parent="pQOqhlOsMSC7EEWwHpTH-52" style="rounded=0;whiteSpace=wrap;html=1;" value="Befindet sich das Plangebiet im einem Wasserschutzgebiet?" vertex="1">
-          <mxGeometry height="60" width="120" x="60" y="200" as="geometry" />
+          <mxGeometry height="60" width="120" x="60" y="220" as="geometry" />
         </mxCell>
         <mxCell id="pQOqhlOsMSC7EEWwHpTH-16" parent="pQOqhlOsMSC7EEWwHpTH-52" style="rounded=0;whiteSpace=wrap;html=1;" value="Welche (geschützten) Arten kommen im Plangebiet vor?" vertex="1">
-          <mxGeometry height="60" width="120" x="60" y="220" as="geometry" />
+          <mxGeometry height="60" width="120" x="60" y="290" as="geometry" />
         </mxCell>
         <mxCell id="pQOqhlOsMSC7EEWwHpTH-17" parent="pQOqhlOsMSC7EEWwHpTH-52" style="rounded=0;whiteSpace=wrap;html=1;" value="Gibt es einen BPlan für das Plangebiet?" vertex="1">
           <mxGeometry height="60" width="120" x="60" y="150" as="geometry" />
