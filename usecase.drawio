@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Seite-1" id="NS0dNTRn_CM_So4BCi2Y">
-    <mxGraphModel dx="2096" dy="2609" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2479" dy="3066" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -48,9 +48,6 @@
         </mxCell>
         <mxCell id="pQOqhlOsMSC7EEWwHpTH-32" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Öffentliche Daten&lt;/font&gt;" vertex="1">
           <mxGeometry height="90" width="160" x="1110" y="1060" as="geometry" />
-        </mxCell>
-        <mxCell id="pQOqhlOsMSC7EEWwHpTH-38" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Bericht über gefundene Daten, sowie relevanter Metadaten&lt;/font&gt;" vertex="1">
-          <mxGeometry height="201" width="160" x="200" y="1250" as="geometry" />
         </mxCell>
         <mxCell id="pQOqhlOsMSC7EEWwHpTH-62" edge="1" parent="1" source="pQOqhlOsMSC7EEWwHpTH-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;strokeColor=light-dark(#FF0000,#EDEDED);" target="pQOqhlOsMSC7EEWwHpTH-38">
           <mxGeometry relative="1" as="geometry" />
@@ -155,6 +152,18 @@
         </mxCell>
         <mxCell id="pQOqhlOsMSC7EEWwHpTH-74" parent="1" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;spacingTop=3;image=img/lib/active_directory/database_cube.svg;points=[[0.501,0,0],[0.5,1,0],[0.003,0.5,0],[1,0.5,0],[1,0.22,0],[1,0.792,0],[0,0.797,0],[0.006,0.218,0]];labelPerimeter=1;imageBackground=#7EA6E0;" value="" vertex="1">
           <mxGeometry height="80" width="72" x="1262" y="298.5" as="geometry" />
+        </mxCell>
+        <mxCell id="pQOqhlOsMSC7EEWwHpTH-76" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;align=center;size=45;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Liste fehlender Daten&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;-&amp;gt; Gutachten nötig&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="185" width="150" x="310" y="1110" as="geometry" />
+        </mxCell>
+        <mxCell id="pQOqhlOsMSC7EEWwHpTH-38" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Bericht über gefundene Daten, sowie relevanter Metadaten&lt;/font&gt;" vertex="1">
+          <mxGeometry height="201" width="160" x="200" y="1250" as="geometry" />
+        </mxCell>
+        <mxCell id="pQOqhlOsMSC7EEWwHpTH-77" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=light-dark(#006d8f, #ededed);strokeWidth=3;dashed=1;fillColor=none;labelPosition=left;verticalLabelPosition=top;align=right;verticalAlign=bottom;" value="&lt;blockquote style=&quot;margin: 0px 0px 0px 40px; border: medium; padding: 0px;&quot;&gt;&lt;blockquote style=&quot;margin: 0px 0px 0px 40px; border: medium; padding: 0px;&quot;&gt;&lt;blockquote style=&quot;margin: 0px 0px 0px 40px; border: medium; padding: 0px;&quot;&gt;&lt;br&gt;&lt;/blockquote&gt;&lt;/blockquote&gt;&lt;/blockquote&gt;" vertex="1">
+          <mxGeometry height="410" width="326" x="154" y="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="pQOqhlOsMSC7EEWwHpTH-78" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#006d8f, #ededed);fontSize=16;fontStyle=1" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Chatbot Output&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="105" x="154" y="1100" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
