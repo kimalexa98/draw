@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Seite-1" id="NS0dNTRn_CM_So4BCi2Y">
-    <mxGraphModel dx="818" dy="1062" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="818" dy="621" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -18,6 +18,24 @@
             <mxPoint x="390" y="210" as="sourcePoint" />
             <mxPoint x="460" y="210" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="pQOqhlOsMSC7EEWwHpTH-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="40" width="110" x="340" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="pQOqhlOsMSC7EEWwHpTH-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="220" width="430" x="50" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="pQOqhlOsMSC7EEWwHpTH-5" parent="1" style="shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;" value="&lt;span style=&quot;caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(27, 29, 30); text-decoration: none; display: inline !important; float: none;&quot;&gt;&quot;Ich möchte ein Wohngebiet auf dem Gebiet XY bauen. Bitte gebe mir die Daten zur Grundlagenermittlung&quot;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="230" x="70" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="pQOqhlOsMSC7EEWwHpTH-6" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Planer/in" vertex="1">
+          <mxGeometry height="60" width="30" x="120" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="pQOqhlOsMSC7EEWwHpTH-7" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;" value="&lt;p style=&quot;caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;&quot;&gt;Textliche Beschreibung des Geltungsbereich&lt;span class=&quot;Apple-converted-space&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="100" width="130" x="320" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="pQOqhlOsMSC7EEWwHpTH-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Räumliche &amp;nbsp;Beschreibung des Planungsgebiet s(z.B. GeoJson, Koordinaten)" vertex="1">
+          <mxGeometry height="60" width="130" x="320" y="470" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
