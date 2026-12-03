@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Seite-1" id="NS0dNTRn_CM_So4BCi2Y">
-    <mxGraphModel dx="1704" dy="2477" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="3155" dy="3100" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -28,7 +28,7 @@
         <mxCell id="pQOqhlOsMSC7EEWwHpTH-24" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fontSize=18;" value="&lt;span style=&quot;text-align: right;&quot;&gt;&lt;font style=&quot;font-size: 22px;&quot;&gt;Hinterlegte Checkliste zur Grundlagenermittlung&lt;/font&gt;&lt;/span&gt;" vertex="1">
           <mxGeometry height="215" width="224" x="1330" y="-355" as="geometry" />
         </mxCell>
-        <mxCell id="pQOqhlOsMSC7EEWwHpTH-31" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;fontSize=18;" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;Datasphere&lt;/font&gt;" vertex="1">
+        <mxCell id="pQOqhlOsMSC7EEWwHpTH-31" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;fontSize=18;" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;Planungsdaten&lt;/font&gt;" vertex="1">
           <mxGeometry height="105" width="160" x="1140" y="-131.5" as="geometry" />
         </mxCell>
         <mxCell id="pQOqhlOsMSC7EEWwHpTH-32" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;fontSize=18;" value="&lt;div&gt;&lt;font style=&quot;font-size: 22px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 22px;&quot;&gt;Öffentliche Daten&lt;/font&gt;" vertex="1">
